@@ -1,0 +1,18 @@
+theme = "modus_operandi_tinted"
+
+[editor]
+scrolloff = 999
+line-number = "relative"
+bufferline = "multiple"
+mouse = false
+auto-format = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+
+[editor.soft-wrap]
+enable = true
+
+[keys.normal]
+C-s = ":w"

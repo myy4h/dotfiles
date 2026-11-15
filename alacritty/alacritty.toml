@@ -2,16 +2,21 @@
 import = [
     "~/.config/alacritty/themes/gnomeish.toml"
 ]
-[terminal]
-shell = "/etc/profiles/per-user/fayeiha/bin/zsh"
+
+[terminal.shell]
+program = "zsh"
+
 [window]
 blur = true
 opacity = 0.8
+padding = { x = 0, y = 0 }
+dynamic_padding = true 
+decorations = "None"
+
 [font]
 size = 12
- 
-[font.normal]
-family = "JetBrainsMono Nerd Font"
+normal = {family = "JetBrainsMono NFM"} 
+bold = {family = "JetBrainsMono NFM SemiBold"} 
 
 [keyboard]
 bindings = [

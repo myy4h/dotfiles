@@ -13,7 +13,8 @@ return {
             "jdtls",
             "emmet_language_server",
             "qmlls",
-            "gopls"
+            "gopls",
+            "postgres_lsp"
         }),
     }
 }
