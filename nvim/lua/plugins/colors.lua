@@ -1,8 +1,14 @@
 return {
-    {
-        "thesimonho/kanagawa-paper.nvim",
-        config = function()
-            vim.cmd.colorscheme "kanagawa-paper-ink"
-        end
-    },
+    "miikanissi/modus-themes.nvim",
+    lazy = false,
+    priority = 1000,
+    config = function()
+        require("modus-themes").setup({
+            style = "modus_operandi",
+            variants = {
+                modus_operandi = "tinted",
+            },
+        })
+        vim.cmd.colorscheme("modus_operandi")
+    end,
 }
