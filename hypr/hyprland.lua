@@ -49,7 +49,7 @@ hl.config({
         gaps_in          = 2,
         gaps_out         = 2,
 
-	border_size      = 1,
+        border_size      = 1,
 
         col              = {
             active_border   = "rgb(a970c1)",
@@ -84,7 +84,7 @@ hl.config({
         blur             = {
             enabled  = true,
             size     = 3,
-            passes   = 3,
+            passes   = 4,
             vibrancy = 0.1696,
         },
     },
