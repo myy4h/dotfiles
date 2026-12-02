@@ -1,14 +1,11 @@
 return {
-    "miikanissi/modus-themes.nvim",
+    "thesimonho/kanagawa-paper",
+    branch = "neovim",
     lazy = false,
     priority = 1000,
-    config = function()
-        require("modus-themes").setup({
-            style = "modus_operandi",
-            variants = {
-                modus_operandi = "tinted",
-            },
-        })
-        vim.cmd.colorscheme("modus_operandi")
+    opts = {}, -- your configuration
+    config = function(_, opts)
+        require("kanagawa-paper").setup(opts)
+        vim.cmd.colorscheme("kanagawa-paper-ink")
     end,
 }
