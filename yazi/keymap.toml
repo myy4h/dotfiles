@@ -1,0 +1,5 @@
+[[mgr.prepend_keymap]]
+on   = "<C-f>"
+run  = 'shell --orphan -- kitty --working-directory "$PWD"'
+desc = "Open terminal here"
+

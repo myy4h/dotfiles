@@ -1,0 +1,27 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/gnomeish.toml"
+]
+
+[terminal.shell]
+program = "zsh"
+
+[window]
+blur = true
+opacity = 0.8
+padding = { x = 0, y = 0 }
+dynamic_padding = true 
+decorations = "None"
+
+[font]
+size = 12
+normal = {family = "JetBrainsMono NFM"} 
+bold = {family = "JetBrainsMono NFM SemiBold"} 
+
+[keyboard]
+bindings = [
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+  { key = "Q", mods = "Control|Shift", action = "Quit" },
+  { key = "F", mods = "Control|Shift", action = "ToggleFullscreen" },
+]
