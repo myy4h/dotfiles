@@ -109,7 +109,7 @@ hl.animation({ leaf = "border", enabled = true, speed = 5.39, bezier = "easeOutQ
 hl.animation({ leaf = "windows", enabled = true, speed = 4.79, spring = "easy" })
 hl.animation({
     leaf = "windowsIn",
-    enabled = true,
+    enabled = false,
     speed = 4.1,
     bezier = "easeOutQuint",
     spring = "easy",
