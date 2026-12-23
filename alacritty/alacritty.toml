@@ -15,8 +15,7 @@ decorations = "None"
 
 [font]
 size = 12
-normal = {family = "JetBrainsMono NFM"} 
-bold = {family = "JetBrainsMono NFM SemiBold"} 
+normal = {family = "Inconsolata SemiExpanded Medium"} 
 
 [keyboard]
 bindings = [
