@@ -47,13 +47,13 @@ hl.env("EDITOR", "nvim")
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-        gaps_in          = 2,
+        gaps_in          = 1,
         gaps_out         = 2,
 
         border_size      = 1,
 
         col              = {
-            active_border   = "rgb(a970c1)",
+            active_border = "rgb(a970c1)",
             inactive_border = "rgba(595959aa)",
         },
         --colors = {"rgba(33ccffee)", "rgba(00ff99ee)"
@@ -69,7 +69,7 @@ hl.config({
 
     decoration = {
         rounding         = 0,
-        --rounding_power   = 20,
+        --rounding_power   = 10,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
