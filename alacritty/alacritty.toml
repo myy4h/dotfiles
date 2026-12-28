@@ -7,11 +7,8 @@ import = [
 program = "zsh"
 
 [window]
-blur = true
-opacity = 0.8
 padding = { x = 0, y = 0 }
 dynamic_padding = true 
-decorations = "None"
 
 [font]
 size = 12

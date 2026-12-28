@@ -1,7 +1,8 @@
 local mainMod = "SUPER"
 
 local term = "kitty"
-local browser = "helium --ozone-platform=x11"
+--local browser = "helium --ozone-platform=x11"
+local browser = "helium"
 local fileEx = "luciole"
 
 --mimic minimized
@@ -19,7 +20,7 @@ hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(term))
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("kitty -e btop"))
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("QTWEBENGINE_FORCE_USE_GBM=0 qutebrowser"))
-hl.bind("ALT + SPACE", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind("ALT + SPACE", hl.dsp.exec_cmd("rofi -show combi -modes combi -combi-modes \"window,drun\""))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileEx))
 hl.bind(mainMod .. "+ SHIFT + E", hl.dsp.exec_cmd(term .. " -e yazi"))
 
