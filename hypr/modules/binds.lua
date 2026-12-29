@@ -1,8 +1,8 @@
 local mainMod = "SUPER"
 
 local term = "kitty"
---local browser = "helium --ozone-platform=x11"
-local browser = "helium"
+local browser = "helium --ozone-platform=x11"
+--local browser = "helium"
 local fileEx = "luciole"
 
 --mimic minimized
