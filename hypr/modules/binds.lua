@@ -91,3 +91,8 @@ hl.bind(mainMod .. " + SHIFT + G", hl.dsp.window.move({ workspace = "name:game" 
 
 hl.bind(mainMod .. " + D", hl.dsp.focus({ workspace = "name:dev" }))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.window.move({ workspace = "name:dev" }))
+
+--noctalia
+local ipc = "noctalia msg "
+
+hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
